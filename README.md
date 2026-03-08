@@ -1,1 +1,1 @@
-# clinic-inventory
+# clinic-inventor
